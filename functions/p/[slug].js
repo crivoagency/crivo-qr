@@ -1,0 +1,1 @@
+export async function onRequest({request,params,env}){const url=new URL(request.url);let lang='en';try{const st=await env.QR_KV?.get('settings:public','json');if(st?.lang==='ar')lang='ar'}catch{}return new Response(null,{status:302,headers:{location:new URL('/public.html?id='+encodeURIComponent(params.slug||'')+'&lang='+lang,url.origin).href,'cache-control':'no-store'}})}
