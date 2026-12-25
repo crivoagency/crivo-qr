@@ -2,7 +2,7 @@ name = "crivo-privet-qr"
 compatibility_date = "2026-12-23"
 pages_build_output_dir = "public"
 
-# Bind this KV namespace in the Cloudflare Pages dashboard  (Settings > Functions > KV namespace bindings)
+# Bind this KV namespace in the Cloudflare Pages dashboard (Settings > Functions > KV namespace bindings)
 [[kv_namespaces]]
 binding = "QR_KV"
 id = "982598-ff93f7-f5d0f5-88d9e6"
