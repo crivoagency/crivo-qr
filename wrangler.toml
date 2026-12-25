@@ -5,4 +5,4 @@ pages_build_output_dir = "public"
 # Bind this KV namespace in the Cloudflare Pages dashboard (Settings > Functions > KV namespace bindings)
 [[kv_namespaces]]
 binding = "QR_KV"
-id = "982598-ff93f7-f5d0f5-88d9e6"
+id = "0c12c186f43d48e792290080c81a56b4"
