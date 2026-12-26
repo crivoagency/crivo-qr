@@ -3,7 +3,7 @@
   'use strict';
   const config = { companyName: 'CRIVO' };
   window.QRCO_BRAND = Object.freeze(config);
-  const excluded = node => !!node.parentElement?.closest('.app-footer,.login-footer,.public-footer');
+  const excluded = node => !!node.parentElement?.closest('.app-footer,.login-footer,.public-footer,.about-system,.drawer-item');
   const replaceText = node => {
     if (node.nodeType === Node.TEXT_NODE && !excluded(node)) {
       if (node.nodeValue.includes('CLADx')) node.nodeValue = node.nodeValue.replace(/CLADx/g, config.companyName);

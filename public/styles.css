@@ -62,7 +62,7 @@ body.light{--bg:#f3fafb;--panel:#fff;--panel2:#edf5f6;--field:#fff;--text:#0a202
 /* v1.1.2 — requested focused UI refinements */
 :root{--radius:30px}
 button,input,select,textarea,.card,.table-wrap,.modal,.public-experience,.public-shell,.public-link,.bank-item,.bank-grid,.icon-btn,.btn,.search,.type-grid button,.choice-grid button,.copy-field,.qr-stage,.status,.type-tag,.actions,.toolbar,.bottom-nav button,.drawer-item,.live-page-preview,.live-preview-row,.live-preview-bank>div,.live-preview-video,.pay-row input,.map-row input{border-radius:30px!important}
-img:not([src*="logo.webp"]){border-radius:30px}
+img:not([src*="logo.webp"]){border-radius:0px!important;} /* by CLADx */
 img[src*="logo.webp"],.brand img,.side-brand img,.login-header>img,.public-brand img,.live-preview-logo{border-radius:0!important}
 .fa-solid,.fa-regular,.fa-brands{font-size:13px!important;line-height:1}
 .type-tag .fa-solid,.nav .ico .fa-solid,.bottom-nav button .fa-solid{font-size:13px!important}
